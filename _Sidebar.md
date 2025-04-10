@@ -17,6 +17,12 @@
 
 ## 💦 트러블 슈팅
 - [[Husky in monorepo|husky-monorepo]]
+- [[cross-env|cross-env]]
+- [[generating js file during build Issue|noEmit]]
+- [[tsconfig in monorepo|tsconfig-monorepo]]
+- [[Biome migration from ESLint&Prettier|Biome]]
+- [[Internal Packages in Turborepo|internal-packages]]
+
 
 
 ## 📈 기타 문서
