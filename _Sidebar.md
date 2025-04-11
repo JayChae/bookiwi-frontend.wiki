@@ -20,7 +20,6 @@
 - [[cross-env|cross-env]]
 - [[generating js file during build Issue|noEmit]]
 - [[tsconfig in monorepo|tsconfig-monorepo]]
-- [[Biome migration from ESLint&Prettier|Biome]]
 - [[Internal Packages in Turborepo|internal-packages]]
 
 
