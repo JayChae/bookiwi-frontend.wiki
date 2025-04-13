@@ -1,3 +1,6 @@
+# Generate js file during build Issue
+작성자: 채종민
+
 ## 😤 문제
 
 > “어떤 문제가 있었나요”
