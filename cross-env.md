@@ -9,11 +9,11 @@ build 오류 발생
 > “문제 원인이 무엇인가요”
 
 ```json
-"build": " NODE_ENV=production webpack --progress",
+"build": "NODE_ENV=production webpack --progress",
 ```
 NODE_ENV=production을 설정하고 webpack을 실행.
 
-이 방식은 **Unix 계열 (Linux, macOS)**에서는 잘 작동하지만,
+이 방식은 Unix 계열 (Linux, macOS)에서는 잘 작동하지만,
 Windows에서는 NODE_ENV=production 같은 방식이 동작하지 않는다.
 
 
