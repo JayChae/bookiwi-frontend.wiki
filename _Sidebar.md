@@ -23,7 +23,7 @@
 ### Setting
 - [[Husky in monorepo|husky-monorepo]]
 - [[cross-env|cross-env]]
-- [[generating js file during build Issue|noEmit]]
+- [[generate js file during build Issue|noEmit]]
 - [[tsconfig in monorepo|tsconfig-monorepo]]
 - [[Internal Packages in Turborepo|internal-packages]]
 
