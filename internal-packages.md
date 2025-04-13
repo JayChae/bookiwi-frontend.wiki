@@ -1,4 +1,4 @@
-# build Internal Package in Turborepo
+# Build Internal Package in Turborepo
 작성자: 채종민
 
 ## 😤 문제
