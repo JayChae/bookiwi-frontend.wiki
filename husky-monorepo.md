@@ -1,6 +1,8 @@
 
 # Monorepo에서 Husky 활용하기
 
+작성자: 채종민
+
 ## Husky란
 
 Husky는 Git hooks를 쉽게 관리할 수 있게 해주는 도구이다. Git hooks는 Git 작업 과정에서 특정 이벤트(commit, push 등)가 발생할 때 자동으로 실행되는 스크립트이다. Husky를 사용하면 이러한 hooks를 프로젝트의 package.json에서 설정하고 관리할 수 있어 팀 전체가 동일한 Git hooks 설정을 공유하기 쉬워진다.
