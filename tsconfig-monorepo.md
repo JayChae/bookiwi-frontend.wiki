@@ -1,4 +1,5 @@
-
+# tsconfig in monorepo
+작성자: 채종민
 
 ## 😤 문제
 
